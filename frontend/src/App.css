@@ -28,7 +28,7 @@ body {
   border-bottom: 1px solid rgba(255, 255, 255, 0.05);
   backdrop-filter: blur(10px);
   padding: 0;
-  height: 56px;
+  height: 44px;
   display: flex;
   align-items: center;
   box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12);
@@ -37,11 +37,11 @@ body {
 .navbar-container {
   width: 100%;
   max-width: 100%;
-  padding: 0 24px;
+  padding: 0 12px;
   display: grid;
   grid-template-columns: 1fr auto 1fr;
   align-items: center;
-  gap: 24px;
+  gap: 12px;
 }
 
 .navbar-brand {
@@ -63,7 +63,7 @@ body {
 }
 
 .logo-icon {
-  font-size: 24px;
+  font-size: 18px;
   font-weight: 600;
   color: #3b82f6;
   opacity: 0.8;
@@ -71,7 +71,7 @@ body {
 
 .logo h1 {
   margin: 0;
-  font-size: 18px;
+  font-size: 14px;
   font-weight: 600;
   color: #e4e6eb;
   letter-spacing: 0.5px;
@@ -86,12 +86,12 @@ body {
 .status-badge {
   display: flex;
   align-items: center;
-  gap: 8px;
-  padding: 6px 14px;
-  border-radius: 6px;
+  gap: 6px;
+  padding: 4px 10px;
+  border-radius: 5px;
   background: rgba(255, 255, 255, 0.04);
   border: 1px solid rgba(255, 255, 255, 0.06);
-  font-size: 13px;
+  font-size: 12px;
   font-weight: 500;
   letter-spacing: 0.2px;
   transition: all 150ms ease;
@@ -148,13 +148,13 @@ body {
 }
 
 .settings-btn {
-  width: 36px;
-  height: 36px;
+  width: 32px;
+  height: 32px;
   border: none;
-  border-radius: 6px;
+  border-radius: 5px;
   background: rgba(255, 255, 255, 0.05);
   color: #e4e6eb;
-  font-size: 16px;
+  font-size: 14px;
   cursor: pointer;
   transition: all 150ms ease;
   display: flex;
@@ -196,7 +196,7 @@ body {
 
 .settings-panel {
   position: fixed;
-  top: 56px;
+  top: 44px;
   right: 0;
   background: rgba(15, 20, 31, 0.98);
   border: 1px solid rgba(255, 255, 255, 0.08);
@@ -221,24 +221,24 @@ body {
 }
 
 .settings-container {
-  padding: 16px 20px;
+  padding: 10px 14px;
 }
 
 .settings-row {
   display: flex;
   flex-direction: column;
-  gap: 12px;
+  gap: 8px;
   min-width: 320px;
 }
 
 .settings-field {
   display: flex;
   flex-direction: column;
-  gap: 5px;
+  gap: 3px;
 }
 
 .field-label {
-  font-size: 12px;
+  font-size: 11px;
   font-weight: 600;
   color: #9ca3af;
   letter-spacing: 0.3px;
@@ -247,12 +247,12 @@ body {
 }
 
 .field-input {
-  padding: 8px 12px;
+  padding: 6px 10px;
   border: 1px solid rgba(255, 255, 255, 0.08);
   border-radius: 5px;
   background: rgba(255, 255, 255, 0.04);
   color: #e4e6eb;
-  font-size: 13px;
+  font-size: 12px;
   font-family: inherit;
   transition: all 150ms ease;
   outline: none;
@@ -284,12 +284,12 @@ body {
 }
 
 .action-btn {
-  padding: 7px 16px;
+  padding: 5px 12px;
   border: 1px solid rgba(255, 255, 255, 0.1);
   border-radius: 5px;
   background: rgba(255, 255, 255, 0.04);
   color: #e4e6eb;
-  font-size: 13px;
+  font-size: 11px;
   font-weight: 500;
   cursor: pointer;
   transition: all 150ms ease;
@@ -335,14 +335,14 @@ body {
 }
 
 .close-btn {
-  width: 32px;
-  height: 32px;
+  width: 28px;
+  height: 28px;
   padding: 0;
   border: 1px solid rgba(255, 255, 255, 0.08);
   border-radius: 5px;
   background: rgba(255, 255, 255, 0.03);
   color: #9ca3af;
-  font-size: 14px;
+  font-size: 12px;
   font-weight: 500;
   cursor: pointer;
   transition: all 150ms ease;
@@ -366,7 +366,7 @@ body {
 .viewer-section {
   flex: 1;
   min-height: 0;
-  padding: 16px 24px;
+  padding: 10px 14px;
   overflow: hidden;
   display: flex;
   flex-direction: column;
