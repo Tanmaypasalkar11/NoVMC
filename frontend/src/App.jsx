@@ -58,62 +58,72 @@ function App() {
       </nav>
 
       {showSettings && (
-        <div className="settings-panel">
-          <div className="settings-container">
-            <div className="settings-row">
-              <div className="settings-field">
-                <label htmlFor="username" className="field-label">Username</label>
-                <input
-                  id="username"
-                  type="text"
-                  value={username}
-                  onChange={(e) => setUsername(e.target.value)}
-                  placeholder="Optional"
-                  className="field-input"
-                  disabled={isConnectRequested && status !== "disconnected"}
-                />
-              </div>
+        <>
+          <div
+            className="settings-overlay"
+            onClick={() => setShowSettings(false)}
+          />
+          <div className="settings-panel">
+            <div className="settings-container">
+              <div className="settings-row">
+                <div className="settings-field">
+                  <label htmlFor="username" className="field-label">
+                    Username
+                  </label>
+                  <input
+                    id="username"
+                    type="text"
+                    value={username}
+                    onChange={(e) => setUsername(e.target.value)}
+                    placeholder="Optional"
+                    className="field-input"
+                    disabled={isConnectRequested && status !== "disconnected"}
+                  />
+                </div>
 
-              <div className="settings-field">
-                <label htmlFor="password" className="field-label">Password</label>
-                <input
-                  id="password"
-                  type="password"
-                  value={password}
-                  onChange={(e) => setPassword(e.target.value)}
-                  placeholder="VNC password"
-                  className="field-input"
-                  disabled={isConnectRequested && status !== "disconnected"}
-                />
-              </div>
+                <div className="settings-field">
+                  <label htmlFor="password" className="field-label">
+                    Password
+                  </label>
+                  <input
+                    id="password"
+                    type="password"
+                    value={password}
+                    onChange={(e) => setPassword(e.target.value)}
+                    placeholder="VNC password"
+                    className="field-input"
+                    disabled={isConnectRequested && status !== "disconnected"}
+                  />
+                </div>
 
-              <div className="settings-actions">
-                <button
-                  className="action-btn connect-btn"
-                  onClick={() => setIsConnectRequested(true)}
-                  disabled={isConnectRequested && status !== "disconnected"}
-                >
-                  Connect
-                </button>
+                <div className="settings-actions">
+                  <button
+                    className="action-btn connect-btn"
+                    onClick={() => setIsConnectRequested(true)}
+                    disabled={isConnectRequested && status !== "disconnected"}
+                  >
+                    Connect
+                  </button>
 
-                <button
-                  className="action-btn disconnect-btn"
-                  onClick={() => setIsConnectRequested(false)}
-                  disabled={!isConnectRequested && status === "disconnected"}
-                >
-                  Disconnect
-                </button>
+                  <button
+                    className="action-btn disconnect-btn"
+                    onClick={() => setIsConnectRequested(false)}
+                    disabled={!isConnectRequested && status === "disconnected"}
+                  >
+                    Disconnect
+                  </button>
 
-                <button
-                  className="close-btn"
-                  onClick={() => setShowSettings(false)}
-                >
-                  ✕
-                </button>
+                  <button
+                    className="close-btn"
+                    onClick={() => setShowSettings(false)}
+                  >
+                    ✕
+                  </button>
+                </div>
               </div>
             </div>
           </div>
-        </div>
+        </>
       )}
 
       <section className="viewer-section">
